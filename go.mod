@@ -3,7 +3,7 @@ module certui
 go 1.27.0
 
 require (
-	codeberg.org/miekg/dns v0.6.152
+	codeberg.org/miekg/dns v0.6.158
 	github.com/TwiN/deepmerge v0.2.2
 	github.com/google/yamlfmt v0.21.0
 	github.com/likexian/whois v1.15.7

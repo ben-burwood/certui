@@ -1,5 +1,5 @@
-codeberg.org/miekg/dns v0.6.152 h1:C7tF+ObKHttCNDWQfKoek5wVWDIQVduVkvqW/nK+maI=
-codeberg.org/miekg/dns v0.6.152/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
+codeberg.org/miekg/dns v0.6.158 h1:gMsLvDJ/xpg0XQdZ5JvTXe9UGV+yDwi/wx9Ie01Nvu8=
+codeberg.org/miekg/dns v0.6.158/go.mod h1:GZQYwBsgLFxE+NImBtNZH/eph/CHD8oHuFVGOLHuaos=
 github.com/TwiN/deepmerge v0.2.2 h1:FUG9QMIYg/j2aQyPPhA3XTFJwXSNHI/swaR4Lbyxwg4=
 github.com/TwiN/deepmerge v0.2.2/go.mod h1:4OHvjV3pPNJCJZBHswYAwk6rxiD8h8YZ+9cPo7nu4oI=
 github.com/google/yamlfmt v0.21.0 h1:9FKApQkDpMKgBjwLFytBHUCgqnQgxaQnci0uiESfbzs=
